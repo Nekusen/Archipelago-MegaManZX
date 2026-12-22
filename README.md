@@ -40,20 +40,22 @@ of the game's levels, which are not in this repository; without them it works on
 
 See [CREDITS.md](CREDITS.md).
 
-## AI Usage Disclosure
+** # AI Usage Disclosure**
+* AI has been used for the following things in this project:
+  * Developing and writing almost all the codebase
+  * Understanding the NDS architecture and patching process
+  * Reverse engineering the game using Ghidra
+  * Test game patching live and read memory addresses using py-desmume
+  * Assist in analyzing best AP practices and standards from other projects
+  * Assist in setting up the project and write the documentation
+  * Developing a "logic editor" tool to speed-up logic definition
+* This project does not contain AI art
+* While AI has made a major part of this project, every change in the code is reviewed by me, and since the first release nothing reaches develop or main without my approval. The code has already been refactored many times and I do manual changes when necessary.
+* Every design decision on how things should work functionality wise has been done by me
+* Each new feature has been thoroughly playtested by me.
 
-- AI has been used for the following things in this project:
-  - Developing and writing almost all the codebase
-  - Understanding the NDS architecture and patching process
-  - Reverse engineering the game using Ghidra
-  - Test game patching live and read memory addresses using py-desmume
-  - Assist in analyzing best AP practices and standards from other projects
-  - Assist in setting up the project and write the documentation
-  - Developing a "logic editor" tool to speed-up logic definition
-- This project does **not** contain AI art
-- While AI has made a major part of this project, every change is reviewed and playtested by me, and since the first release nothing reaches develop or main without my approval. The code has already been refactored many times, and I've done several small changes here and there when I've noticed things I didn't like.
-- Every design decision on **how** things should work functionality wise has been done by me
-- Each new feature has been thoroughly playtested by me.
+TL;DR => Most of the code is AI Generated, but everything is reviewed and I've forced myself to manually aprove every change before it gets merged.
+Even then, I don't like the state the project is atm, and my views on using agentic code have changed over time, so I'm rewriting everything.
 
 ## License
 
